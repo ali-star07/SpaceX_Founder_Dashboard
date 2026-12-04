@@ -1,9 +1,21 @@
+
 import type { Metadata } from "next";
 import "./globals.css";
+
 export const metadata: Metadata = {
   title: "Founder Intelligence | SpaceX",
-  description: "Founder, financial performance, competitive position and risk intelligence dashboard.",
+  description:
+    "An interactive business intelligence dashboard exploring SpaceX, its founder, financial performance, competitors and business risks.",
 };
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body>{children}</body></html>;
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
 }
