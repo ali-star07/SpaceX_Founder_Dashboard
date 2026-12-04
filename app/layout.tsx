@@ -4,8 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Founder Intelligence | SpaceX",
-  description:
-    "An interactive business intelligence dashboard exploring SpaceX, its founder, financial performance, competitors and business risks.",
+  description: "SpaceX Founder Intelligence Dashboard",
 };
 
 export default function RootLayout({
